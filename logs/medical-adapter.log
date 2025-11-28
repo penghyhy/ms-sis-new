@@ -53,3 +53,473 @@
 2025-11-28 17:15:18 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
 2025-11-28 17:15:18 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2025-11-28 17:15:18 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-28 17:40:42 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new] & group[platform]
+2025-11-28 17:40:42 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new.yaml] & group[platform]
+2025-11-28 17:40:42 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new-encrypt.yaml] & group[platform]
+2025-11-28 17:40:42 [main] INFO  o.s.c.b.c.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-ms-sis-new-encrypt.yaml,platform'}, BootstrapPropertySource {name='bootstrapProperties-ms-sis-new.yaml,platform'}, BootstrapPropertySource {name='bootstrapProperties-ms-sis-new,platform'}, BootstrapPropertySource {name='bootstrapProperties-global.yaml,global'}]
+2025-11-28 17:40:42 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - The following profiles are active: encrypt
+2025-11-28 17:40:43 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-11-28 17:40:43 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-11-28 17:40:43 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9ms. Found 0 Redis repository interfaces.
+2025-11-28 17:40:43 [main] WARN  o.springframework.boot.actuate.endpoint.EndpointId - Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2025-11-28 17:40:43 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - Skipping MapperFactoryBean with name 'adAddressMapper' and 'com.rubikstack.sis.gateway.addr.mapper.AdAddressMapper' mapperInterface. Bean already defined with the same name!
+2025-11-28 17:40:43 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.rubikstack.sis.gateway.*.mapper]' package. Please check your configuration.
+2025-11-28 17:40:43 [main] INFO  o.springframework.cloud.context.scope.GenericScope - BeanFactory id=3cefb703-e38a-33d6-89bb-0d2680eaa6f5
+2025-11-28 17:40:43 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 9901 (http)
+2025-11-28 17:40:43 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-28 17:40:43 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.46]
+2025-11-28 17:40:44 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-28 17:40:44 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1358 ms
+2025-11-28 17:40:45 [main] INFO  org.redisson.Version - Redisson 3.17.4
+2025-11-28 17:40:45 [main] WARN  i.n.resolver.dns.DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS.
+2025-11-28 17:40:45 [redisson-netty-2-9] INFO  o.r.connection.pool.MasterPubSubConnectionPool - 1 connections initialized for 172.16.255.26/172.16.255.26:30774
+2025-11-28 17:40:45 [redisson-netty-2-19] INFO  org.redisson.connection.pool.MasterConnectionPool - 24 connections initialized for 172.16.255.26/172.16.255.26:30774
+2025-11-28 17:40:45 [main] INFO  c.r.s.i.c.c.impl.CircuitBreakerServiceImpl - 熔断器服务初始化完成，配置: CircuitBreakerConfig(failureThreshold=10, failureRateThreshold=50.0, timeWindowMillis=60000, waitDurationInOpenState=30000, permittedNumberOfCallsInHalfOpenState=5, successRateInHalfOpenState=80.0, enabled=false, slidingWindowSize=100)
+2025-11-28 17:40:46 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 23 endpoint(s) beneath base path '/actuator'
+2025-11-28 17:40:46 [main] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-11-28 17:40:46 [main] INFO  o.s.scheduling.concurrent.ThreadPoolTaskScheduler - Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-11-28 17:40:46 [main] INFO  com.rubikstack.common.log.MethodLogAutoConfigurer - >>>>>>>> 配置启用自定义方法日志打印注解 @MethodCustomLog!
+2025-11-28 17:40:46 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2Controller#getDocumentation(String, HttpServletRequest)]
+2025-11-28 17:40:46 [main] INFO  com.rubikstack.swagger.SwaggerPrefixAutoConfigurer - >>>>>>>> 配置启用自定义swagger访问前缀! 访问Path：[/sis-new/swagger-ui.html,/sis-new/doc.html]
+2025-11-28 17:40:47 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 9901 (http) with context path ''
+2025-11-28 17:40:47 [main] INFO  s.d.s.web.plugins.DocumentationPluginsBootstrapper - Context refreshed
+2025-11-28 17:40:47 [main] INFO  s.d.s.web.plugins.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2025-11-28 17:40:47 [main] INFO  s.d.spring.web.scanners.ApiListingReferenceScanner - Scanning for api listing references
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - Started MsSisNewRunApplication in 6.208 seconds (JVM running for 7.136)
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - ------------------------------------------------------------
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [ms-sis-new]服务启动成功|端口号：9901
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [MySql]连接：jdbc:mysql://172.16.255.26:30577/pf_pub?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&useSSL=false&serverTimezone=GMT%2B8
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [Redis]连接：172.16.255.26:30774
+2025-11-28 17:40:47 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - ------------------------------------------------------------
+2025-11-28 17:40:47 [RMI TCP Connection(2)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-28 17:40:47 [RMI TCP Connection(3)-127.0.0.1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-28 17:40:47 [RMI TCP Connection(3)-127.0.0.1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-28 17:40:47 [RMI TCP Connection(3)-127.0.0.1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 7 ms
+2025-11-28 17:40:47 [RMI TCP Connection(2)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-28 17:41:13 [http-nio-9901-exec-2] INFO  c.r.s.i.a.controller.MedicalInsuranceController - 接收到医保请求: HisRequestDTO(patientTypeCode=33, systemType=null, businessType=null, operator=null, operatorNo=null, operatorName=null, operateType=null, orgCode=null, operatorDeptId=null, operatorDeptName=null, transactionType=0303, hospitalCode=H33010301538, transactionParams=null, cityCode=null, hisOrderNo=null, patientId=null, patientName=null, totalAmount=null, medicalAmount=null, medicalItems=null, treatmentDate=null, extendParam=null, extendParams=null)
+2025-11-28 17:41:13 [http-nio-9901-exec-2] ERROR c.r.s.i.i.service.impl.RedisRateLimiterServiceImpl - 令牌桶限流检查失败, key: rate_limit:33:H33010301538:0303
+org.springframework.dao.InvalidDataAccessApiUsageException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0x55d7d87a, L:/192.168.11.196:55896 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@3a3454df[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 51], [49]]; nested exception is org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0x55d7d87a, L:/192.168.11.196:55896 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@3a3454df[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 51], [49]]
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:52)
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:35)
+	at org.springframework.data.redis.PassThroughExceptionTranslationStrategy.translate(PassThroughExceptionTranslationStrategy.java:44)
+	at org.redisson.spring.data.connection.RedissonConnection.transform(RedissonConnection.java:199)
+	at org.redisson.spring.data.connection.RedissonConnection.syncFuture(RedissonConnection.java:194)
+	at org.redisson.spring.data.connection.RedissonConnection.sync(RedissonConnection.java:364)
+	at org.redisson.spring.data.connection.RedissonConnection.write(RedissonConnection.java:730)
+	at org.redisson.spring.data.connection.RedissonConnection.eval(RedissonConnection.java:1905)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.data.redis.core.CloseSuppressingInvocationHandler.invoke(CloseSuppressingInvocationHandler.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy209.eval(Unknown Source)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.lambda$acquireTokenBucket$0(RedisRateLimiterServiceImpl.java:289)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:228)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:188)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:175)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquireTokenBucket(RedisRateLimiterServiceImpl.java:275)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquirePermit(RedisRateLimiterServiceImpl.java:206)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.tryAcquire(RedisRateLimiterServiceImpl.java:81)
+	at com.rubikstack.sis.insurance3.adapter.ratelimit.RateLimitManager.checkRateLimit(RateLimitManager.java:35)
+	at com.rubikstack.sis.insurance3.adapter.facade.MedicalInsuranceFacade.processMedicalRequest(MedicalInsuranceFacade.java:65)
+	at com.rubikstack.sis.insurance3.adapter.controller.MedicalInsuranceController.process(MedicalInsuranceController.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:652)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:733)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.SecurityBasicAuthFilter.doFilter(SecurityBasicAuthFilter.java:84)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.ProductionSecurityFilter.doFilter(ProductionSecurityFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:87)
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0x55d7d87a, L:/192.168.11.196:55896 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@3a3454df[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 51], [49]]
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:370)
+	at org.redisson.client.handler.CommandDecoder.decodeCommand(CommandDecoder.java:198)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:137)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:113)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:507)
+	at io.netty.handler.codec.ReplayingDecoder.callDecode(ReplayingDecoder.java:366)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:276)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:989)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2025-11-28 17:41:13 [http-nio-9901-exec-2] WARN  c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败 - [],错误数量: 0
+2025-11-28 17:41:13 [http-nio-9901-exec-2] ERROR c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败："treatmentDate:就诊日期不能为空;medicalItems:结算交易必须提供医疗项目明细;"[]
+2025-11-28 17:41:18 [http-nio-9901-exec-3] INFO  c.r.s.i.a.controller.MedicalInsuranceController - 接收到医保请求: HisRequestDTO(patientTypeCode=33, systemType=null, businessType=null, operator=null, operatorNo=null, operatorName=null, operateType=null, orgCode=null, operatorDeptId=null, operatorDeptName=null, transactionType=0303, hospitalCode=H33010301538, transactionParams=null, cityCode=null, hisOrderNo=null, patientId=null, patientName=null, totalAmount=null, medicalAmount=null, medicalItems=null, treatmentDate=null, extendParam=null, extendParams=null)
+2025-11-28 17:41:18 [http-nio-9901-exec-3] ERROR c.r.s.i.i.service.impl.RedisRateLimiterServiceImpl - 令牌桶限流检查失败, key: rate_limit:33:H33010301538:0303
+org.springframework.dao.InvalidDataAccessApiUsageException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xf7c6a58a, L:/192.168.11.196:55899 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@32b7bad2[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 56], [49]]; nested exception is org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xf7c6a58a, L:/192.168.11.196:55899 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@32b7bad2[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 56], [49]]
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:52)
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:35)
+	at org.springframework.data.redis.PassThroughExceptionTranslationStrategy.translate(PassThroughExceptionTranslationStrategy.java:44)
+	at org.redisson.spring.data.connection.RedissonConnection.transform(RedissonConnection.java:199)
+	at org.redisson.spring.data.connection.RedissonConnection.syncFuture(RedissonConnection.java:194)
+	at org.redisson.spring.data.connection.RedissonConnection.sync(RedissonConnection.java:364)
+	at org.redisson.spring.data.connection.RedissonConnection.write(RedissonConnection.java:730)
+	at org.redisson.spring.data.connection.RedissonConnection.eval(RedissonConnection.java:1905)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.data.redis.core.CloseSuppressingInvocationHandler.invoke(CloseSuppressingInvocationHandler.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy209.eval(Unknown Source)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.lambda$acquireTokenBucket$0(RedisRateLimiterServiceImpl.java:289)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:228)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:188)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:175)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquireTokenBucket(RedisRateLimiterServiceImpl.java:275)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquirePermit(RedisRateLimiterServiceImpl.java:206)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.tryAcquire(RedisRateLimiterServiceImpl.java:81)
+	at com.rubikstack.sis.insurance3.adapter.ratelimit.RateLimitManager.checkRateLimit(RateLimitManager.java:35)
+	at com.rubikstack.sis.insurance3.adapter.facade.MedicalInsuranceFacade.processMedicalRequest(MedicalInsuranceFacade.java:65)
+	at com.rubikstack.sis.insurance3.adapter.controller.MedicalInsuranceController.process(MedicalInsuranceController.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:652)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:733)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.SecurityBasicAuthFilter.doFilter(SecurityBasicAuthFilter.java:84)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.ProductionSecurityFilter.doFilter(ProductionSecurityFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:87)
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xf7c6a58a, L:/192.168.11.196:55899 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@32b7bad2[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 50, 56, 55, 56], [49]]
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:370)
+	at org.redisson.client.handler.CommandDecoder.decodeCommand(CommandDecoder.java:198)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:137)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:113)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:507)
+	at io.netty.handler.codec.ReplayingDecoder.callDecode(ReplayingDecoder.java:366)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:276)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:989)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2025-11-28 17:41:18 [http-nio-9901-exec-3] WARN  c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败 - [],错误数量: 0
+2025-11-28 17:41:18 [http-nio-9901-exec-3] ERROR c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败："treatmentDate:就诊日期不能为空;medicalItems:结算交易必须提供医疗项目明细;"[]
+2025-11-28 17:43:36 [Thread-1] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2025-11-28 17:43:36 [Thread-7] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2025-11-28 17:43:36 [Thread-7] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2025-11-28 17:43:36 [Thread-1] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2025-11-28 17:43:36 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskScheduler - Shutting down ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-11-28 17:43:36 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Start destroying NacosRestTemplate
+2025-11-28 17:43:36 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Destruction of the end
+2025-11-28 17:43:36 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Start destroying NacosRestTemplate
+2025-11-28 17:43:36 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Destruction of the end
+2025-11-28 17:43:36 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-11-28 17:43:36 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-28 17:43:36 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-28 17:44:04 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new] & group[platform]
+2025-11-28 17:44:04 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new.yaml] & group[platform]
+2025-11-28 17:44:04 [main] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[ms-sis-new-encrypt.yaml] & group[platform]
+2025-11-28 17:44:04 [main] INFO  o.s.c.b.c.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-ms-sis-new-encrypt.yaml,platform'}, BootstrapPropertySource {name='bootstrapProperties-ms-sis-new.yaml,platform'}, BootstrapPropertySource {name='bootstrapProperties-ms-sis-new,platform'}, BootstrapPropertySource {name='bootstrapProperties-global.yaml,global'}]
+2025-11-28 17:44:04 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - The following profiles are active: encrypt
+2025-11-28 17:44:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-11-28 17:44:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-11-28 17:44:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10ms. Found 0 Redis repository interfaces.
+2025-11-28 17:44:05 [main] WARN  o.springframework.boot.actuate.endpoint.EndpointId - Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2025-11-28 17:44:05 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - Skipping MapperFactoryBean with name 'adAddressMapper' and 'com.rubikstack.sis.gateway.addr.mapper.AdAddressMapper' mapperInterface. Bean already defined with the same name!
+2025-11-28 17:44:05 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.rubikstack.sis.gateway.*.mapper]' package. Please check your configuration.
+2025-11-28 17:44:05 [main] INFO  o.springframework.cloud.context.scope.GenericScope - BeanFactory id=3cefb703-e38a-33d6-89bb-0d2680eaa6f5
+2025-11-28 17:44:05 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 9901 (http)
+2025-11-28 17:44:05 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-28 17:44:05 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.46]
+2025-11-28 17:44:05 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-28 17:44:05 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1285 ms
+2025-11-28 17:44:06 [main] INFO  org.redisson.Version - Redisson 3.17.4
+2025-11-28 17:44:06 [main] WARN  i.n.resolver.dns.DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS.
+2025-11-28 17:44:06 [redisson-netty-2-9] INFO  o.r.connection.pool.MasterPubSubConnectionPool - 1 connections initialized for 172.16.255.26/172.16.255.26:30774
+2025-11-28 17:44:06 [redisson-netty-2-19] INFO  org.redisson.connection.pool.MasterConnectionPool - 24 connections initialized for 172.16.255.26/172.16.255.26:30774
+2025-11-28 17:44:07 [main] INFO  c.r.s.i.c.c.impl.CircuitBreakerServiceImpl - 熔断器服务初始化完成，配置: CircuitBreakerConfig(failureThreshold=10, failureRateThreshold=50.0, timeWindowMillis=60000, waitDurationInOpenState=30000, permittedNumberOfCallsInHalfOpenState=5, successRateInHalfOpenState=80.0, enabled=false, slidingWindowSize=100)
+2025-11-28 17:44:07 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 23 endpoint(s) beneath base path '/actuator'
+2025-11-28 17:44:07 [main] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-11-28 17:44:08 [main] INFO  o.s.scheduling.concurrent.ThreadPoolTaskScheduler - Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.common.log.MethodLogAutoConfigurer - >>>>>>>> 配置启用自定义方法日志打印注解 @MethodCustomLog!
+2025-11-28 17:44:08 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2Controller#getDocumentation(String, HttpServletRequest)]
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.swagger.SwaggerPrefixAutoConfigurer - >>>>>>>> 配置启用自定义swagger访问前缀! 访问Path：[/sis-new/swagger-ui.html,/sis-new/doc.html]
+2025-11-28 17:44:08 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 9901 (http) with context path ''
+2025-11-28 17:44:08 [main] INFO  s.d.s.web.plugins.DocumentationPluginsBootstrapper - Context refreshed
+2025-11-28 17:44:08 [main] INFO  s.d.s.web.plugins.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2025-11-28 17:44:08 [main] INFO  s.d.spring.web.scanners.ApiListingReferenceScanner - Scanning for api listing references
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - Started MsSisNewRunApplication in 5.94 seconds (JVM running for 6.417)
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - ------------------------------------------------------------
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [ms-sis-new]服务启动成功|端口号：9901
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [MySql]连接：jdbc:mysql://172.16.255.26:30577/pf_pub?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&useSSL=false&serverTimezone=GMT%2B8
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - [Redis]连接：172.16.255.26:30774
+2025-11-28 17:44:08 [main] INFO  com.rubikstack.sis.MsSisNewRunApplication - ------------------------------------------------------------
+2025-11-28 17:44:09 [RMI TCP Connection(2)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-28 17:44:09 [RMI TCP Connection(3)-127.0.0.1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-28 17:44:09 [RMI TCP Connection(3)-127.0.0.1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-28 17:44:09 [RMI TCP Connection(3)-127.0.0.1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2025-11-28 17:44:09 [RMI TCP Connection(2)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-28 17:44:17 [http-nio-9901-exec-1] INFO  c.r.s.i.a.controller.MedicalInsuranceController - 接收到医保请求: HisRequestDTO(patientTypeCode=33, systemType=null, businessType=null, operator=null, operatorNo=null, operatorName=null, operateType=null, orgCode=null, operatorDeptId=null, operatorDeptName=null, transactionType=0303, hospitalCode=H33010301538, transactionParams=null, cityCode=null, hisOrderNo=null, patientId=null, patientName=null, totalAmount=null, medicalAmount=null, medicalItems=null, treatmentDate=null, extendParam=null, extendParams=null)
+2025-11-28 17:44:17 [http-nio-9901-exec-1] ERROR c.r.s.i.i.service.impl.RedisRateLimiterServiceImpl - 令牌桶限流检查失败, key: rate_limit:33:H33010301538:0303
+org.springframework.dao.InvalidDataAccessApiUsageException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xb4b21961, L:/192.168.11.196:57554 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@10d47e04[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 51, 48, 53, 55], [49]]; nested exception is org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xb4b21961, L:/192.168.11.196:57554 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@10d47e04[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 51, 48, 53, 55], [49]]
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:52)
+	at org.redisson.spring.data.connection.RedissonExceptionConverter.convert(RedissonExceptionConverter.java:35)
+	at org.springframework.data.redis.PassThroughExceptionTranslationStrategy.translate(PassThroughExceptionTranslationStrategy.java:44)
+	at org.redisson.spring.data.connection.RedissonConnection.transform(RedissonConnection.java:199)
+	at org.redisson.spring.data.connection.RedissonConnection.syncFuture(RedissonConnection.java:194)
+	at org.redisson.spring.data.connection.RedissonConnection.sync(RedissonConnection.java:364)
+	at org.redisson.spring.data.connection.RedissonConnection.write(RedissonConnection.java:730)
+	at org.redisson.spring.data.connection.RedissonConnection.eval(RedissonConnection.java:1905)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.data.redis.core.CloseSuppressingInvocationHandler.invoke(CloseSuppressingInvocationHandler.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy209.eval(Unknown Source)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.lambda$acquireTokenBucket$0(RedisRateLimiterServiceImpl.java:289)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:228)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:188)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:175)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquireTokenBucket(RedisRateLimiterServiceImpl.java:275)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.acquirePermit(RedisRateLimiterServiceImpl.java:206)
+	at com.rubikstack.sis.insurance3.infrastructure.service.impl.RedisRateLimiterServiceImpl.tryAcquire(RedisRateLimiterServiceImpl.java:81)
+	at com.rubikstack.sis.insurance3.adapter.ratelimit.RateLimitManager.checkRateLimit(RateLimitManager.java:35)
+	at com.rubikstack.sis.insurance3.adapter.facade.MedicalInsuranceFacade.processMedicalRequest(MedicalInsuranceFacade.java:65)
+	at com.rubikstack.sis.insurance3.adapter.controller.MedicalInsuranceController.process(MedicalInsuranceController.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:652)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:733)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.SecurityBasicAuthFilter.doFilter(SecurityBasicAuthFilter.java:84)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at com.github.xiaoymin.swaggerbootstrapui.filter.ProductionSecurityFilter.doFilter(ProductionSecurityFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:87)
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: org.redisson.client.RedisException: ERR Error compiling script (new function): user_script:2: 'end' expected (to close 'function' at line 1) near '<eof>' . channel: [id: 0xb4b21961, L:/192.168.11.196:57554 - R:172.16.255.26/172.16.255.26:30774] command: (EVAL), promise: java.util.concurrent.CompletableFuture@10d47e04[Not completed, 1 dependents], params: [[108, 111, 99, 97, 108, 32, 116, 111, 107, 101, ...], 2, [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [114, 97, 116, 101, 95, 108, 105, 109, 105, 116, ...], [53, 46, 48], [49, 48], [49, 55, 54, 52, 51, 50, 51, 48, 53, 55], [49]]
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:370)
+	at org.redisson.client.handler.CommandDecoder.decodeCommand(CommandDecoder.java:198)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:137)
+	at org.redisson.client.handler.CommandDecoder.decode(CommandDecoder.java:113)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:507)
+	at io.netty.handler.codec.ReplayingDecoder.callDecode(ReplayingDecoder.java:366)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:276)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:379)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:365)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:989)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2025-11-28 17:44:17 [http-nio-9901-exec-1] WARN  c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败 - [],错误数量: 0
+2025-11-28 17:44:17 [http-nio-9901-exec-1] ERROR c.r.s.i.adapter.facade.MedicalInsuranceFacade - 参数校验失败："treatmentDate:就诊日期不能为空;medicalItems:结算交易必须提供医疗项目明细;"[]
+2025-11-28 17:44:20 [Thread-1] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2025-11-28 17:44:20 [Thread-7] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2025-11-28 17:44:20 [Thread-7] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2025-11-28 17:44:20 [Thread-1] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2025-11-28 17:44:20 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskScheduler - Shutting down ExecutorService 'Nacos-Watch-Task-Scheduler'
+2025-11-28 17:44:20 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Start destroying NacosRestTemplate
+2025-11-28 17:44:20 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Destruction of the end
+2025-11-28 17:44:20 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Start destroying NacosRestTemplate
+2025-11-28 17:44:20 [SpringContextShutdownHook] WARN  com.alibaba.nacos.client.naming - [NamingHttpClientManager] Destruction of the end
+2025-11-28 17:44:20 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-11-28 17:44:20 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-28 17:44:20 [SpringContextShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
