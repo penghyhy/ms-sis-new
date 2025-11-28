@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Auto generate by cloud scm.-->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <artifactId>wowjoy-platform-service-parent</artifactId>
+        <groupId>cn.wowjoy</groupId>
+        <version>0.0.2-SNAPSHOT</version>
+        <relativePath/>
+    </parent>
+    <groupId>com.rubikstack</groupId>
+    <artifactId>ms-sis-new</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <name>ms-sis-new</name>
+
+    <dependencies>
+        <!--  从基础Commons  -->
+        <dependency>
+            <groupId>cn.wowjoy</groupId>
+            <artifactId>wowjoy-platform-commons</artifactId>
+        </dependency>
+        <!--  数据库密码加密  -->
+        <dependency>
+            <groupId>cn.wowjoy</groupId>
+            <artifactId>wowjoy-platform-data-encrypt</artifactId>
+        </dependency>
+        <!--  Redis  -->
+        <dependency>
+            <groupId>cn.wowjoy</groupId>
+            <artifactId>wowjoy-platform-redis-starter</artifactId>
+        </dependency>
+        <!--  Mybatis-Plus  -->
+        <dependency>
+            <groupId>cn.wowjoy</groupId>
+            <artifactId>wowjoy-platform-mybatis-plus-starter</artifactId>
+        </dependency>
+        <!--  Swagger  -->
+        <dependency>
+            <groupId>cn.wowjoy</groupId>
+            <artifactId>wowjoy-platform-swagger-request-starter</artifactId>
+        </dependency>
+        <!-- logback 打印tranceId 与 spanId -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-sleuth</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.30</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+    <repositories>
+        <repository>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+            <id>nexus</id>
+            <name>Nexus Repository</name>
+            <url>https://maven-hz.rubikstack.com/repository/maven-public</url>
+        </repository>
+    </repositories>
+    <pluginRepositories>
+        <pluginRepository>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+            <id>nexus</id>
+            <name>Nexus Repository</name>
+            <url>https://maven-hz.rubikstack.com/repository/maven-public</url>
+        </pluginRepository>
+    </pluginRepositories>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>com.spotify</groupId>
+                <artifactId>dockerfile-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.rubikstack.iss.gateway.addr.mapper.AdAddressMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.rubikstack.sis.gateway.addr.mapper.entity.AbAddress">
+        <id column="increment_id" property="incrementId"/>
+        <result column="addr_id" property="addrId"/>
+        <result column="parent_addr_id" property="parentAddrId"/>
+        <result column="addr_code" property="addrCode"/>
+        <result column="addr_name" property="addrName"/>
+        <result column="addr_full_name" property="addrFullName"/>
+        <result column="addr_level" property="addrLevel"/>
+        <result column="addr_type" property="addrType"/>
+        <result column="display_sort_id" property="displaySortId"/>
+        <result column="search_code1" property="searchCode1"/>
+        <result column="search_code2" property="searchCode2"/>
+        <result column="search_code3" property="searchCode3"/>
+        <result column="create_time" property="createTime"/>
+        <result column="creator" property="creator"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="updater" property="updater"/>
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        increment_id
+        , addr_id, parent_addr_id, addr_code, addr_name, addr_full_name, addr_level, addr_type, display_sort_id, search_code1, search_code2, search_code3, create_time, creator, update_time, updater
+    </sql>
+
+
+</mapper>
+

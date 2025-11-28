@@ -1,0 +1,198 @@
+mysql:
+  iss:
+    db: iss
+    host: 172.16.255.26
+    port: 30577
+    username: root
+    password: d/Fz3VOqIQfwfzdZapP4KEu0uPH/CmgO
+
+redis:
+  iss:
+    host: 172.16.255.26
+    port: 30774
+    database: 10
+    password: wowjoy
+sys:
+  custom:
+    param: test
+
+server:
+  port: 9901
+spring:
+  application:
+    name: ms-sis-new
+  profiles:
+    include: encrypt
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${mysql.iss.username}
+    url: jdbc:mysql://${mysql.iss.host}:${mysql.iss.port}/pf_pub?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&useSSL=false&serverTimezone=GMT%2B8
+    type: com.zaxxer.hikari.HikariDataSource
+    password: WOWJOY(${mysql.iss.password})
+  redis:
+    database: ${redis.iss.database}
+    host: ${redis.iss.host}
+    port: ${redis.iss.port}
+    password: ${redis.iss.password}
+
+# mybatis plus conf
+mybatis-plus:
+  mapper-locations: classpath:com/rubikstack/sis/gateway/*/mapper/*.xml
+  type-handlers-package: cn.wowjoy.platform.mybatisplus.handler
+  configuration:
+    call-setters-on-nulls: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+    map-underscore-to-camel-case: true
+    default-enum-type-handler: cn.wowjoy.platform.mybatisplus.handler.EnumTypeHandler
+  global-config:
+    banner: false
+    db-config:
+      logic-delete-value: true
+      logic-not-delete-value: false
+
+pf:
+  tools:
+    custom:
+      log:
+        enable: true
+      swagger:
+        prefix: /sis-new
+        base-package: com.rubikstack.sis.core
+        info-title: 医保接口服务平台新
+        info-description: 医保接口服务平台新
+
+
+medical:
+  beijing:
+    base-url: https://medical.beijing.gov.cn/api
+    app-id: ${BEIJING_APP_ID:your_app_id}
+    app-secret: ${BEIJING_APP_SECRET:your_app_secret}
+    timeout: 30000
+  shanghai:
+    base-url: https://medical.shanghai.gov.cn/api
+    access-token: ${SHANGHAI_ACCESS_TOKEN:your_access_token}
+    timeout: 30000
+  guangdong:
+    base-url: https://medical.guangdong.gov.cn/api
+    app-key: ${GUANGDONG_APP_KEY:your_app_key}
+    app-secret: ${GUANGDONG_APP_SECRET:your_app_secret}
+    timeout: 30000
+
+
+logging:
+  level:
+    com.medical.insurance: INFO
+    org.springframework.web: INFO
+    com.medical.insurance3.infrastructure.client: DEBUG
+    org.apache.http: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{50} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{50} - %msg%n"
+  file:
+    name: logs/medical-adapter.log
+
+
+# application.yml 中添加HTTP配置
+http:
+  client:
+    connect-timeout: 30000
+    read-timeout: 60000
+    connection-request-timeout: 30000
+    max-total: 200
+    default-max-per-route: 50
+    validate-after-inactivity: 2000
+
+
+# application.yml 中添加熔断器配置
+circuit-breaker:
+  enabled: false
+  failure-threshold: 10
+  failure-rate-threshold: 50.0
+  time-window-millis: 60000
+  wait-duration-in-open-state: 30000
+  permitted-number-of-calls-in-half-open-state: 5
+  success-rate-in-half-open-state: 80.0
+  sliding-window-size: 100
+
+
+# application.yml 中添加限流配置
+rate-limiter:
+  enabled: true
+  default-config:
+    permits-per-second: 20.0
+    rate-limit-type: TOKEN_BUCKET
+    burst-factor: 5
+    enabled: true
+    dimension: PROVINCE
+    strategy: FAST_FAIL
+  province-configs:
+    110000:  # 北京
+      permits-per-second: 5.0
+      burst-factor: 2
+      dimension: PROVINCE
+    310000:  # 上海
+      permits-per-second: 10.0
+      burst-factor: 3
+      dimension: PROVINCE
+    440000:  # 广东
+      permits-per-second: 15.0
+      burst-factor: 4
+      dimension: PROVINCE
+    33: # 浙江
+      permits-per-second: 15.0
+      burst-factor: 4
+      dimension: PROVINCE
+
+security:
+  enabled: false
+  ip-whitelist:
+    enabled: false
+    allow-empty: false
+    cache-timeout: 1800
+  signature:
+    enabled: false
+    algorithm: "MD5"
+    timestamp-tolerance: 300
+    nonce-required: false
+  rate-limit:
+    enabled: true
+    default-max-requests: 100
+    time-window: 60
+  hospitals:
+    configs:
+      "H33010301538":
+        hospital-name: "树兰（杭州）医院"
+        enabled: true
+        secret: "a1b2c3d4e5f6g7h8"
+        allowed-interfaces:
+          - "0303"
+          - "SETTLEMENT"
+          - "CANCEL_SETTLEMENT"
+          - "QUERY_PATIENT"
+        max-requests-per-minute: 200
+        hospital-level: "三级甲等"
+        contact-person: "张医生"
+        contact-phone: "13800138000"
+        contact-email: "zhang@hospital.com"
+        expire-time: "2025-12-31 23:59:59"
+        remark: "重点合作医院"
+      "HOSPITAL_002":
+        hospital-name: "上海瑞金医院"
+        enabled: true
+        secret: "x1y2z3a4b5c6d7e8"
+        ip-whitelist:
+          - "192.168.2.0/24"
+          - "10.0.1.100"
+        allowed-interfaces:
+          - "PRE_SETTLEMENT"
+          - "SETTLEMENT"
+          - "QUERY_PATIENT"
+          - "QUERY_SETTLEMENT"
+        max-requests-per-minute: 150
+        hospital-level: "三级甲等"
+        contact-person: "李医生"
+        contact-phone: "13900139000"
+        expire-time: "2024-12-31 23:59:59"
+        remark: "上海地区合作医院"
